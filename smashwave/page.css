@@ -1,0 +1,91 @@
+/* Written by Tools/Site/build_page.mjs of the Smashwave repository: change it there. */
+@font-face{font-family:"Chakra Petch";src:url(/smashwave/fonts/ChakraPetch-Bold.ttf);font-weight:700;font-display:swap}
+@font-face{font-family:Oxanium;src:url(/smashwave/fonts/Oxanium-ExtraBold.ttf);font-weight:800;font-display:swap}
+@font-face{font-family:Barlow;src:url(/smashwave/fonts/Barlow-Regular.ttf);font-weight:400;font-display:swap}
+@font-face{font-family:Barlow;src:url(/smashwave/fonts/Barlow-SemiBold.ttf);font-weight:600;font-display:swap}
+:root{--navy:#0d1846;--cream:#fff9ea;--yellow:#ffcc47;--mint:#5de6cb;--slant:clamp(28px,6vw,96px);--side:max(20px,calc((100vw - 1120px)/2))}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--navy);color:var(--cream);font:400 1.125rem/1.55 Barlow,system-ui,sans-serif;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:4px solid var(--yellow);outline-offset:4px;border-radius:6px}
+h1,h2{font-family:"Chakra Petch",sans-serif;line-height:.95;text-wrap:balance}
+h2{font-size:clamp(2.6rem,6.4vw,4.6rem);text-shadow:.03em .06em 0 var(--deep,#0a1240)}
+
+/* Every world is a slanted band: rays from behind the picture, dark under the words. */
+.hero,.game,.garage{--at:72% 55%;background:repeating-conic-gradient(from 7.5deg at var(--at),#ffffff12 0 7.5deg,#0000 7.5deg 15deg),radial-gradient(circle at var(--at),var(--light),var(--dark) 62%)}
+.game,.garage,.faq{position:relative;margin-top:calc(var(--slant)*-1);padding:calc(var(--slant) + 64px) var(--side);clip-path:polygon(0 var(--slant),100% 0,100% calc(100% - var(--slant)),0 100%)}
+.faq{clip-path:polygon(0 var(--slant),100% 0,100% 100%,0 100%)}
+
+.hero{--light:#4c7bff;--dark:#101f63;padding:20px var(--side) calc(var(--slant) + 40px);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:0 32px;align-items:center}
+nav{grid-column:1/-1;display:flex;gap:8px;justify-content:flex-end;margin-bottom:12px}
+nav>*{padding:8px 14px;border-radius:99px;text-decoration:none}
+nav a:hover{background:#ffffff1f}
+nav span{background:var(--cream);color:var(--navy);font-weight:600}
+.logo{display:block;font-size:clamp(4.6rem,11vw,8.4rem);line-height:.82;text-transform:uppercase;color:var(--yellow);text-shadow:.04em .08em 0 #0a1240;transform:rotate(-3deg);transform-origin:0 50%;margin-bottom:.28em}
+.head{display:block;font:800 clamp(1.7rem,3.4vw,2.5rem)/1.1 Oxanium,sans-serif}
+.lead{font-size:1.25rem;margin:16px 0 28px;max-width:34em}
+.play{display:inline-block;background:var(--yellow);color:var(--navy);font:800 1.3rem/1 Oxanium,sans-serif;padding:20px 32px 22px;border-radius:99px;text-decoration:none;box-shadow:0 7px 0 #0a1240;transition:transform .12s,box-shadow .12s}
+.play:hover{transform:translateY(2px);box-shadow:0 5px 0 #0a1240}
+.play:active{transform:translateY(7px);box-shadow:0 0 0 #0a1240}
+.note{margin-top:22px}
+.crew{position:relative;aspect-ratio:1/.92}
+.crew img{position:absolute;filter:drop-shadow(0 14px 12px #0008)}
+.c-colosso{width:47%;left:32%;top:-3%}.c-flecha{width:43%;left:-3%;top:1%;rotate:-6deg}.c-picape{width:37%;left:67%;top:9%;rotate:4deg}.c-bomba{width:24%;left:76%;top:44%;rotate:10deg}.c-torre{width:48%;left:-5%;top:48%}.c-prisma{width:47%;left:54%;top:56%;rotate:3deg}.c-esportivo{width:55%;left:21%;top:50%;rotate:-2deg}
+
+.game{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 72px;align-items:center}
+.game:nth-of-type(even){--at:28% 55%}
+.game:nth-of-type(even) .words{order:2}
+.words p{max-width:32em;font-size:1.25rem}
+.words .tag{font:800 clamp(1.35rem,2.4vw,1.75rem)/1.2 Oxanium,sans-serif;color:var(--ink);margin:14px 0 12px}
+.arrancada{--light:#8a3fe0;--dark:#2a0f63;--ink:var(--mint);--deep:#1a0840}
+.spacewave{--light:#f0672e;--dark:#5a1212;--ink:var(--yellow);--deep:#33070b}
+.estilingue{--light:#3fa0f0;--dark:#12306f;--ink:var(--yellow);--deep:#0a1b48}
+.kit{--light:#ffe08a;--dark:#ffc02e;--ink:#1c3aa8;--deep:#fff3c4;color:var(--navy)}
+.prisma{--light:#9a6be8;--dark:#38206e;--ink:var(--mint);--deep:#1d1040}
+.scene{position:relative;width:min(100%,400px);justify-self:center}
+.shot{width:100%;border:8px solid var(--cream);border-radius:32px;box-shadow:0 20px 40px #0006;rotate:2deg}
+.game:nth-of-type(even) .shot{rotate:-2deg}
+.figure{position:absolute;filter:drop-shadow(0 16px 12px #0007)}
+.estilingue .scene{width:min(100%,520px);margin-bottom:36px}
+.arrancada .f1{width:88%;left:20%;bottom:-13%;rotate:-3deg}
+.spacewave .f1{width:72%;left:-20%;bottom:-8%}.spacewave .f2{width:40%;right:-14%;top:-6%;rotate:12deg}
+.estilingue .f1{width:36%;left:-9%;bottom:-20%;rotate:-8deg}.estilingue .f2{width:36%;right:-7%;bottom:-24%;rotate:6deg}
+.kit .f1{width:78%;left:-20%;bottom:-13%}.kit .f2{width:36%;right:-14%;top:-5%;rotate:10deg}
+.prisma .f1{width:70%;left:-19%;bottom:-13%;rotate:-4deg}.prisma .f2{width:56%;right:-19%;bottom:2%;rotate:5deg}
+
+.garage{--light:#23c7a8;--dark:#0d4b57;--at:50% 70%;--deep:#07303a}
+.garage p{max-width:36em;font-size:1.25rem;margin-top:16px}
+.garage ul{list-style:none;padding:0;margin:20px 0 0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
+.garage li{text-align:center;font-weight:600}
+.garage li img{width:116%;max-width:none;aspect-ratio:1.12;object-fit:contain;object-position:50% 100%;margin:0 -8% 8px;filter:drop-shadow(0 10px 8px #0006)}
+
+.faq{background:var(--cream);color:var(--navy);--deep:var(--yellow)}
+dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 64px;margin:36px 0 44px}
+dt{font:800 1.3rem/1.25 Oxanium,sans-serif;margin-bottom:6px}
+dd{margin:0;max-width:34em}
+footer{padding:32px var(--side) 48px;display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between}
+footer a{display:inline-block;padding:6px 0;margin-right:24px}
+
+@media (max-width:820px){
+.hero,.game{grid-template-columns:minmax(0,1fr)}
+.hero,.game,.game:nth-of-type(even){--at:50% 72%}
+.game:nth-of-type(even) .words{order:0}
+nav{justify-content:flex-start;margin-left:-6px}
+nav>*{padding:10px 14px}
+.logo{margin-top:16px}
+.crew{margin-top:20px}
+.scene{width:min(76%,340px);margin:20px 0 40px}
+.estilingue .scene{width:92%;margin-bottom:72px}
+.garage ul{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 4px}
+dl{grid-template-columns:minmax(0,1fr);gap:26px}
+.play{display:block;text-align:center}
+}
+/* One moment of motion: the crew lands on the page once. */
+@media (prefers-reduced-motion:no-preference){
+@keyframes land{from{opacity:0;transform:translateY(-40px) scale(.7)}60%{opacity:1;transform:translateY(6px) scale(1.04)}to{transform:none}}
+.crew img{animation:land .5s cubic-bezier(.3,.7,.3,1) backwards}
+.c-flecha{animation-delay:.08s}.c-picape{animation-delay:.16s}.c-bomba{animation-delay:.24s}.c-torre{animation-delay:.3s}.c-prisma{animation-delay:.36s}.c-esportivo{animation-delay:.44s}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.play{transition:none}}
