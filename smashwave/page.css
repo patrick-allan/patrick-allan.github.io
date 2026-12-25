@@ -32,7 +32,7 @@ nav span{background:var(--cream);color:var(--navy);font-weight:600}
 .note{margin-top:22px}
 .crew{position:relative;aspect-ratio:1/.92}
 .crew img{position:absolute;filter:drop-shadow(0 14px 12px #0008)}
-.c-colosso{width:47%;left:32%;top:-3%}.c-flecha{width:43%;left:-3%;top:1%;rotate:-6deg}.c-picape{width:37%;left:67%;top:9%;rotate:4deg}.c-bomba{width:24%;left:76%;top:44%;rotate:10deg}.c-torre{width:48%;left:-5%;top:48%}.c-prisma{width:47%;left:54%;top:56%;rotate:3deg}.c-esportivo{width:55%;left:21%;top:50%;rotate:-2deg}
+.c-colosso{width:47%;left:32%;top:-3%}.c-fenix{width:43%;left:-3%;top:1%;rotate:-6deg}.c-hatch{width:37%;left:67%;top:9%;rotate:4deg}.c-bomba{width:24%;left:76%;top:44%;rotate:10deg}.c-torre{width:48%;left:-5%;top:48%}.c-prisma{width:47%;left:54%;top:56%;rotate:3deg}.c-esportivo{width:55%;left:21%;top:50%;rotate:-2deg}
 
 .game{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 72px;align-items:center}
 .game:nth-of-type(even){--at:28% 55%}
@@ -41,6 +41,7 @@ nav span{background:var(--cream);color:var(--navy);font-weight:600}
 .words .tag{font:800 clamp(1.35rem,2.4vw,1.75rem)/1.2 Oxanium,sans-serif;color:var(--ink);margin:14px 0 12px}
 .arrancada{--light:#8a3fe0;--dark:#2a0f63;--ink:var(--mint);--deep:#1a0840}
 .spacewave{--light:#f0672e;--dark:#5a1212;--ink:var(--yellow);--deep:#33070b}
+.manobra{--light:#5e86a8;--dark:#14202c;--ink:var(--yellow);--deep:#0a121a}
 .estilingue{--light:#3fa0f0;--dark:#12306f;--ink:var(--yellow);--deep:#0a1b48}
 .kit{--light:#ffe08a;--dark:#ffc02e;--ink:#1c3aa8;--deep:#fff3c4;color:var(--navy)}
 .prisma{--light:#9a6be8;--dark:#38206e;--ink:var(--mint);--deep:#1d1040}
@@ -48,9 +49,10 @@ nav span{background:var(--cream);color:var(--navy);font-weight:600}
 .shot{width:100%;border:8px solid var(--cream);border-radius:32px;box-shadow:0 20px 40px #0006;rotate:2deg}
 .game:nth-of-type(even) .shot{rotate:-2deg}
 .figure{position:absolute;filter:drop-shadow(0 16px 12px #0007)}
-.estilingue .scene{width:min(100%,520px);margin-bottom:36px}
+.estilingue .scene,.manobra .scene{width:min(100%,520px);margin-bottom:36px}
 .arrancada .f1{width:88%;left:20%;bottom:-13%;rotate:-3deg}
 .spacewave .f1{width:72%;left:-20%;bottom:-8%}.spacewave .f2{width:40%;right:-14%;top:-6%;rotate:12deg}
+.manobra .f1{width:46%;left:-11%;bottom:-24%;rotate:-3deg}.manobra .f2{width:44%;right:-9%;bottom:-22%;rotate:3deg}
 .estilingue .f1{width:36%;left:-9%;bottom:-20%;rotate:-8deg}.estilingue .f2{width:36%;right:-7%;bottom:-24%;rotate:6deg}
 .kit .f1{width:78%;left:-20%;bottom:-13%}.kit .f2{width:36%;right:-14%;top:-5%;rotate:10deg}
 .prisma .f1{width:70%;left:-19%;bottom:-13%;rotate:-4deg}.prisma .f2{width:56%;right:-19%;bottom:2%;rotate:5deg}
@@ -58,6 +60,7 @@ nav span{background:var(--cream);color:var(--navy);font-weight:600}
 .garage{--light:#23c7a8;--dark:#0d4b57;--at:50% 70%;--deep:#07303a}
 .garage p{max-width:36em;font-size:1.25rem;margin-top:16px}
 .garage ul{list-style:none;padding:0;margin:20px 0 0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
+.garage .ships{grid-template-columns:repeat(8,minmax(0,1fr))}
 .garage li{text-align:center;font-weight:600}
 .garage li img{width:116%;max-width:none;aspect-ratio:1.12;object-fit:contain;object-position:50% 100%;margin:0 -8% 8px;filter:drop-shadow(0 10px 8px #0006)}
 
@@ -77,8 +80,9 @@ nav>*{padding:10px 14px}
 .logo{margin-top:16px}
 .crew{margin-top:20px}
 .scene{width:min(76%,340px);margin:20px 0 40px}
-.estilingue .scene{width:92%;margin-bottom:72px}
+.estilingue .scene,.manobra .scene{width:92%;margin-bottom:72px}
 .garage ul{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 4px}
+.garage .ships{grid-template-columns:repeat(4,minmax(0,1fr))}
 dl{grid-template-columns:minmax(0,1fr);gap:26px}
 .play{display:block;text-align:center}
 }
@@ -86,6 +90,6 @@ dl{grid-template-columns:minmax(0,1fr);gap:26px}
 @media (prefers-reduced-motion:no-preference){
 @keyframes land{from{opacity:0;transform:translateY(-40px) scale(.7)}60%{opacity:1;transform:translateY(6px) scale(1.04)}to{transform:none}}
 .crew img{animation:land .5s cubic-bezier(.3,.7,.3,1) backwards}
-.c-flecha{animation-delay:.08s}.c-picape{animation-delay:.16s}.c-bomba{animation-delay:.24s}.c-torre{animation-delay:.3s}.c-prisma{animation-delay:.36s}.c-esportivo{animation-delay:.44s}
+.c-fenix{animation-delay:.08s}.c-hatch{animation-delay:.16s}.c-bomba{animation-delay:.24s}.c-torre{animation-delay:.3s}.c-prisma{animation-delay:.36s}.c-esportivo{animation-delay:.44s}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.play{transition:none}}
