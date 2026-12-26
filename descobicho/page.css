@@ -70,6 +70,7 @@ main section{padding:clamp(64px,9vw,112px) var(--lado)}
 .modos dt,.jogos b{font:600 1.2rem/1.25 Fredoka,system-ui,sans-serif}
 .modos dd{margin:0}
 .quiz h3+p{margin-top:8px}
+.quiz p+h3{margin-top:28px}
 .telas{position:relative;width:min(100%,460px);justify-self:center;padding-bottom:7%}
 .tela{border:7px solid var(--tinta);border-radius:30px;background:var(--tinta)}
 .telas .atras{width:54%}
