@@ -1,0 +1,149 @@
+/* Página do Descobicho no site. Fonte: tool/site/ do repositório do app. */
+@font-face{font-family:Fredoka;src:url(fonts/Fredoka-SemiBold.ttf);font-weight:600;font-display:swap}
+@font-face{font-family:Fredoka;src:url(fonts/Fredoka-Bold.ttf);font-weight:700;font-display:swap}
+@font-face{font-family:"Nunito Sans";src:url(fonts/NunitoSans-Regular.ttf);font-weight:400;font-display:swap}
+@font-face{font-family:"Nunito Sans";src:url(fonts/NunitoSans-ExtraBold.ttf);font-weight:800;font-display:swap}
+:root{
+  --mata:#1d6a42;--mata-escura:#15512f;--lupa:#e9a23b;--lupa-escura:#b9771f;
+  --papel:#f4f6ff;--linha:#c9cde6;--tinta:#1d1b3a;--tinta-suave:#55536f;
+  --laranja:#ff7a3d;--amarelo:#ffd23f;--violeta:#7b5cf0;--ceu:#cfe7ff;
+  --lado:max(20px,calc((100vw - 1120px)/2));
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--mata);color:var(--tinta);font:400 1.125rem/1.55 "Nunito Sans",system-ui,sans-serif}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:Fredoka,system-ui,sans-serif;font-weight:700;line-height:1.05;text-wrap:balance}
+main h2{font-size:clamp(2.1rem,5.2vw,3.5rem)}
+main h3{font-size:1.5rem}
+p{max-width:36em;text-wrap:pretty}
+:focus-visible{outline:4px solid var(--amarelo);outline-offset:4px;border-radius:12px}
+.quiz :focus-visible,.kids :focus-visible,.mural :focus-visible,.perguntas :focus-visible{outline-color:#2f5fe8}
+
+/* O botão do app: cor chapada e um degrau embaixo. */
+.botao{--cor:#fff;--degrau:#0004;display:inline-block;border:0;border-radius:18px;padding:13px 20px 14px;background:var(--cor);color:var(--tinta);font:600 1.125rem/1.2 Fredoka,system-ui,sans-serif;text-decoration:none;box-shadow:0 6px 0 var(--degrau);cursor:pointer;transition:transform .1s,box-shadow .1s}
+.botao:active{transform:translateY(5px);box-shadow:0 1px 0 var(--degrau)}
+.play{--cor:var(--amarelo);--degrau:#a87c06;font-size:1.375rem;font-weight:700;padding:18px 28px 20px;border-radius:24px}
+.ouvir{--cor:#2f5fe8;--degrau:#1f43b0;color:#fff}
+.ouvir::before{content:"";display:inline-block;width:.8em;height:.9em;margin-right:.55em;background:currentColor;clip-path:polygon(0 0,100% 50%,0 100%);vertical-align:-.08em}
+.ouvir.tocando::before{clip-path:polygon(0 0,35% 0,35% 100%,65% 100%,65% 0,100% 0,100% 100%,0 100%)}
+
+/* Abertura */
+.abertura{padding:clamp(28px,5vw,64px) var(--lado) clamp(48px,6vw,80px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 56px;align-items:center;color:#fff;overflow:hidden}
+.nome{display:block;font-size:clamp(3.4rem,8.2vw,6.1rem);line-height:.95;letter-spacing:-.01em}
+.linha{display:block;margin-top:.45em;font-size:clamp(1.55rem,3vw,2.25rem);line-height:1.15;color:var(--amarelo)}
+.lead{margin:18px 0 28px;font-size:1.25rem}
+.abertura .play{--degrau:#0b3a20}
+.nota{margin-top:22px}
+.jogo{display:grid;justify-items:center;text-align:center}
+.pergunta{font-size:clamp(1.7rem,3vw,2.25rem);margin-bottom:18px}
+.lupa{position:relative;width:min(74vw,350px);aspect-ratio:1;margin:0 0 54px -26px}
+.lupa::before{content:"";position:absolute;left:50%;top:50%;width:74%;height:17%;margin-top:-8.5%;transform-origin:0 50%;transform:rotate(45deg);border-radius:0 99px 99px 0;background:var(--lupa);box-shadow:4px 6px 0 var(--mata-escura)}
+.vidro{position:absolute;inset:0;display:grid;place-items:center;border:20px solid var(--lupa);border-radius:50%;background:var(--mata-escura);overflow:hidden;box-shadow:0 8px 0 var(--mata-escura)}
+.vidro img{width:100%;height:100%;object-fit:cover;transform:scale(var(--zoom,1));transform-origin:var(--x,50%) var(--y,50%);transition:transform .9s cubic-bezier(.3,.9,.3,1)}
+.vidro p{padding:0 26px;font:600 1.7rem/1.2 Fredoka,system-ui,sans-serif}
+.vidro .ouvir{font-size:1.5rem;padding:20px 28px 22px;border-radius:26px}
+.opcoes{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.opcoes .botao{--degrau:#0b3a20}
+.opcoes .botao:disabled{cursor:default;opacity:.55}
+.opcoes .certo:disabled{--cor:#c9f2d8;opacity:1}
+.opcoes .errado:disabled{--cor:#ffd0d9;opacity:1}
+.resposta{min-height:8.2em;margin-top:18px;max-width:27em}
+.segue{--cor:var(--amarelo);--degrau:#0b3a20;display:block;margin:12px auto 0}
+.roda{position:relative;height:clamp(330px,42vw,500px)}
+.roda img{position:absolute;bottom:0;width:40%}
+.roda img:nth-child(1){left:30%;width:46%;z-index:3}
+.roda img:nth-child(2){left:2%;z-index:2}
+.roda img:nth-child(3){left:64%;z-index:2}
+.roda img:nth-child(4){left:12%;bottom:38%;width:34%}
+.roda img:nth-child(5){left:54%;bottom:38%;width:34%}
+
+/* Faixas: cada parte do jogo tem a cor que tem no app. */
+main section{padding:clamp(64px,9vw,112px) var(--lado)}
+.quiz,.kids,.duelo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px 72px;align-items:center}
+.texto>p{margin-top:16px}
+.quiz{background:var(--papel)}
+.modos{margin:26px 0 36px}
+.modos div{display:grid;grid-template-columns:9.6em minmax(0,1fr);gap:0 16px;align-items:baseline;padding:11px 0;border-top:2px solid var(--linha)}
+.modos div:last-child{border-bottom:2px solid var(--linha)}
+.modos dt,.jogos b{font:600 1.2rem/1.25 Fredoka,system-ui,sans-serif}
+.modos dd{margin:0}
+.quiz h3+p{margin-top:8px}
+.telas{position:relative;width:min(100%,460px);justify-self:center;padding-bottom:7%}
+.tela{border:7px solid var(--tinta);border-radius:30px;background:var(--tinta)}
+.telas .atras{width:54%}
+.telas .frente{position:absolute;right:0;bottom:0;width:54%}
+
+.kids{background:var(--ceu);position:relative;padding-bottom:clamp(120px,16vw,210px);overflow:hidden}
+.kids::before,.kids::after{content:"";position:absolute;border-radius:50%;left:-10%;bottom:-150px;width:80%;height:240px;background:#a9dba0}
+.kids::after{left:38%;bottom:-180px;width:80%;height:260px;background:#8ccf86}
+.kids>*{position:relative;z-index:1}
+.kids .ouvir{margin:24px 0 8px}
+.jogos{list-style:none;padding:0;margin-top:22px;display:grid;grid-template-columns:1fr 1fr;gap:16px 24px;font-size:1.05rem;line-height:1.4}
+.jogos b{display:block}
+.combinado{margin-top:26px!important;font-weight:800}
+
+.bichinho{background:var(--violeta);color:#fff;padding-bottom:0!important}
+.bichinho .texto{max-width:44em}
+.bichinho .texto p{max-width:none;font-size:1.2rem}
+.turma{list-style:none;display:grid;grid-template-columns:repeat(9,minmax(0,1fr));margin:44px calc(var(--lado)*-1) 0;padding:0 var(--lado);background:linear-gradient(#0000 58%,#5b3fd0 58%)}
+.turma li{text-align:center;font:600 1.05rem/1.2 Fredoka,system-ui,sans-serif;padding-bottom:28px}
+.turma img{width:128%;max-width:none;margin-left:-14%;margin-bottom:8px}
+
+.duelo{background:var(--laranja)}
+.duelo .texto p{font-size:1.2rem}
+.mesa{justify-self:center;display:grid;grid-template-columns:auto auto auto;align-items:center;gap:18px;font:700 1.3rem/1 Fredoka,system-ui,sans-serif}
+.mesa img{width:250px;border:7px solid var(--tinta);border-radius:30px;rotate:90deg;margin:-88px 88px}
+.lado{writing-mode:vertical-rl}
+.lado.dois{rotate:180deg}
+
+.mural{background:var(--papel)}
+.mural>p{margin:14px 0 30px}
+.fotos{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:14px}
+.fotos li{flex:var(--r) 1 calc(var(--r)*190px);font:600 1rem/1.2 Fredoka,system-ui,sans-serif}
+.fotos img{width:100%;aspect-ratio:var(--r);object-fit:cover;border-radius:12px;margin-bottom:6px}
+details{margin-top:28px}
+summary{cursor:pointer;font:600 1.15rem/1.35 Fredoka,system-ui,sans-serif}
+.mural details h3{font-size:1.2rem;margin:20px 0 4px}
+.mural details p{max-width:none}
+
+.perguntas{background:#e4e8fb;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:24px 56px;align-items:start}
+.perguntas details{margin:0;border-top:2px solid var(--linha);padding:16px 0}
+.perguntas details:last-child{border-bottom:2px solid var(--linha)}
+.perguntas details p{margin-top:8px}
+
+footer{color:#fff;padding:clamp(56px,8vw,96px) var(--lado) 48px}
+.fim{display:flex;flex-wrap:wrap;gap:24px 40px;align-items:center;justify-content:space-between;margin-bottom:52px}
+.chamada{font:700 clamp(1.9rem,4.4vw,3rem)/1.08 Fredoka,system-ui,sans-serif;max-width:13em;text-wrap:balance}
+footer .play{--degrau:#0b3a20}
+.links{max-width:none;display:flex;flex-wrap:wrap;gap:10px 28px}
+footer details{font-size:1rem}
+footer details p{margin:10px 0}
+footer ul{padding-left:1.1em;columns:2;column-gap:40px}
+footer li{break-inside:avoid;margin-bottom:4px}
+
+@media (max-width:820px){
+  .abertura,.quiz,.kids,.duelo,.perguntas{grid-template-columns:minmax(0,1fr)}
+  .kids .texto{order:-1}
+  .turma{grid-template-columns:repeat(3,minmax(0,1fr));background:none;row-gap:4px}
+  .turma img{width:92%;margin-left:4%}
+  .turma li{padding-bottom:22px}
+  .mesa{grid-template-columns:auto;justify-items:center;gap:14px}
+  .mesa img{rotate:none;margin:0;width:min(64vw,250px)}
+  .lado{writing-mode:horizontal-tb}
+  .lado.um{rotate:180deg}.lado.dois{rotate:none}
+  .fotos{gap:12px}
+  .fotos li{flex-basis:calc(var(--r)*120px)}
+  .fotos li:nth-child(n+11){display:none}
+}
+@media (max-width:480px){
+  .jogos{grid-template-columns:1fr}
+  .modos div{grid-template-columns:1fr}
+  footer ul{columns:1}
+  .fala .play{display:block;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .vidro img,.botao{transition:none}
+}

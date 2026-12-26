@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="50 0 300 400" data-skin="#C08B7C" data-mouth="200 220 0.72" data-hat="200 111 1.05" data-eyes="200 178 1.05" data-neck="200 270 1" data-body="200 318 56 56" data-cheeks="154 246 208" data-eye-shape="head-0" data-mouth-shape="face-0">
+<g fill="none" stroke="#1D1B3A" stroke-width="6.8" stroke-linejoin="round" stroke-linecap="round">
+<g id="tail" data-pivot="254 337">
+<path id="tail-0" data-region="10" d="M250 350 C296 366 334 340 334 296 C334 262 306 246 288 262 C276 274 286 292 298 286 C306 282 310 290 308 302 C304 326 280 334 256 324 Z" fill="#FF8A24"/>
+</g>
+<g id="body">
+<ellipse id="body-0" data-region="11" cx="200" cy="318" rx="56" ry="56" fill="#FFA94D"/>
+<ellipse id="body-1" data-region="12" cx="200" cy="330" rx="30" ry="34" fill="#FFD08A"/>
+</g>
+<g id="feet">
+<ellipse id="feet-0" data-region="13" cx="170" cy="373" rx="25" ry="13" fill="#C08B7C"/>
+<ellipse id="feet-1" data-region="14" cx="230" cy="373" rx="25" ry="13" fill="#C08B7C"/>
+<path d="M162 374 V383 M170 375 V384 M178 374 V383 M222 374 V383 M230 375 V384 M238 374 V383" fill="none" stroke-width="4.5"/>
+</g>
+<g id="armL" data-pivot="158 290">
+<path id="armL-0" data-region="16" d="M158 284 C138 292 126 318 136 338 C142 350 160 348 161 334 C156 322 160 310 170 300 C174 292 166 282 158 284 Z" fill="#FFA94D"/>
+</g>
+<g id="armR" data-pivot="242 290">
+<path id="armR-0" data-region="17" d="M242 284 C262 292 274 318 264 338 C258 350 240 348 239 334 C244 322 240 310 230 300 C226 292 234 282 242 284 Z" fill="#FFA94D"/>
+</g>
+<g id="mane">
+<path id="mane-0" data-region="18" d="M200 90 Q215.1 68.7 240.9 77.3 Q240.3 96 239.9 98.7 Q261.9 86 285.7 100.4 Q273.6 120.9 271.9 123.1 Q296.4 121.5 315.4 143.9 Q292.2 157 289.7 158.4 Q311.9 168.1 320.4 197.6 Q292.6 197.4 289.7 197.6 Q305.2 216.7 298.6 247 Q274.6 233.9 271.9 232.9 Q277.6 257.7 256.6 278.8 Q241.9 259.3 239.9 257.3 Q234.7 282.9 206.8 286.5 Q200.9 268.6 200 266 Q199.1 268.6 193.2 286.5 Q165.3 282.9 160.1 257.3 Q158.1 259.3 143.4 278.8 Q122.4 257.7 128.1 232.9 Q125.4 233.9 101.4 247 Q94.8 216.7 110.3 197.6 Q107.4 197.4 79.6 197.6 Q88.1 168.1 110.3 158.4 Q107.8 157 84.6 143.9 Q103.6 121.5 128.1 123.1 Q126.4 120.9 114.3 100.4 Q138.1 86 160.1 98.7 Q159.7 96 159.1 77.3 Q184.9 68.7 200 90 Z" fill="#FF8A24"/>
+<path d="M150 108 C142 118 137 128 134 138 M250 108 C258 118 263 128 266 138 M118 196 C121 206 125 214 131 222 M282 196 C279 206 275 214 269 222 M200 92 V106 M186 94 L189 107 M214 94 L211 107" fill="none" stroke-width="4.5"/>
+</g>
+<g id="head">
+<path id="head-0" data-region="20" d="M200 146 C210 128 252 128 262 158 C268 182 258 206 246 222 C236 238 220 246 200 246 C180 246 164 238 154 222 C142 206 132 182 138 158 C148 128 190 128 200 146 Z" fill="#C08B7C"/>
+</g>
+<g id="eyeL" data-pivot="172 178" data-r="16">
+<ellipse id="eyeL-0" data-region="21" cx="172" cy="178" rx="16" ry="16" fill="#FFFFFF"/>
+<ellipse cx="173" cy="180" rx="8.5" ry="8.5" fill="#1D1B3A" stroke="none" class="pupil"/>
+</g>
+<g id="eyeR" data-pivot="228 178" data-r="16">
+<ellipse id="eyeR-0" data-region="23" cx="228" cy="178" rx="16" ry="16" fill="#FFFFFF"/>
+<ellipse cx="227" cy="180" rx="8.5" ry="8.5" fill="#1D1B3A" stroke="none" class="pupil"/>
+</g>
+<g id="face">
+<path id="face-0" data-region="25" d="M200 200 C218 198 232 208 232 220 C232 234 216 240 200 240 C184 240 168 234 168 220 C168 208 182 198 200 200 Z" fill="#E0B3A4"/>
+<path d="M194 207 V210 M206 207 V210" fill="none" stroke-width="6"/>
+</g>
+<g id="mouth">
+<path d="M184 222 C190 231 210 231 216 222" fill="none"/>
+</g>
+<g transform="translate(200 111) scale(1.05)">
+<g fill="none" stroke="#1D1B3A" stroke-width="6.8" stroke-linejoin="round" stroke-linecap="round">
+<path d="M0 -41 V-58" fill="none"/>
+<path d="M-48 4 C-48 -56 48 -56 48 4 Z" fill="#FFD23F"/>
+<path d="M-48 4 C-48 -26 -24 -41 0 -41 C-12 -30 -18 -14 -18 4 Z" fill="#E5383B"/>
+<path d="M48 4 C48 -26 24 -41 0 -41 C12 -30 18 -14 18 4 Z" fill="#2F5FE8"/>
+<path d="M-52 -4 C-20 4 20 4 52 -4 L52 8 C20 16 -20 16 -52 8 Z" fill="#3BB273"/>
+<ellipse cx="-21" cy="-60" rx="19" ry="7" fill="#E5383B"/>
+<ellipse cx="21" cy="-60" rx="19" ry="7" fill="#2F5FE8"/>
+<ellipse cx="0" cy="-60" rx="6" ry="6" fill="#FFD23F"/>
+</g>
+</g></g>
+</svg>

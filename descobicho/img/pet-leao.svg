@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="50 0 300 400" data-skin="#FFD23F" data-mouth="200 220 0.8" data-hat="200 118 1" data-eyes="200 168 0.95" data-neck="200 292 1.05" data-body="200 318 64 58" data-cheeks="150 250 210" data-eye-shape="head-0" data-mouth-shape="face-0">
+<g fill="none" stroke="#1D1B3A" stroke-width="6.8" stroke-linejoin="round" stroke-linecap="round">
+<g id="tail" data-pivot="258 338">
+<path d="M254 340 C292 344 314 316 310 282" fill="none"/>
+<path id="tail-0" data-region="7" d="M308 290 C296 284 290 272 296 262 L288 252 L302 252 L300 238 L312 248 L320 236 L322 252 L334 250 L326 262 C334 272 328 288 316 290 C314 292 310 292 308 290 Z" fill="#9C6B3F"/>
+</g>
+<g id="body">
+<ellipse id="body-0" data-region="8" cx="200" cy="318" rx="64" ry="58" fill="#FFD23F"/>
+</g>
+<g id="feet">
+<ellipse id="feet-0" data-region="9" cx="170" cy="372" rx="25" ry="14" fill="#FFD23F"/>
+<ellipse id="feet-1" data-region="10" cx="230" cy="372" rx="25" ry="14" fill="#FFD23F"/>
+<path d="M162 374 V383 M178 374 V383 M222 374 V383 M238 374 V383" fill="none" stroke-width="4.5"/>
+</g>
+<g id="mane">
+<path id="mane-0" data-region="11" d="M200 80 Q205.9 54.6 239 47.4 Q243.4 71.3 236.7 87 Q252.7 66.6 286 72.2 Q280.3 95.2 267.9 106.9 Q290.4 94.5 317.9 111.7 Q304 130.5 288.7 136.8 Q313.9 133.3 331.6 158.5 Q311.9 171.2 296 172 Q320.9 177.4 327.1 206.4 Q303.7 211.6 288.7 207.2 Q310.5 221 305 250.3 Q280.5 246.7 267.9 237.1 Q283.3 258.2 266.3 284.1 Q244.6 271.2 236.7 257 Q242.3 282.6 215.3 301 Q200.9 280.6 200 264 Q194.1 289.4 161 296.6 Q156.6 272.7 163.3 257 Q147.3 277.4 114 271.8 Q119.7 248.8 132.1 237.1 Q109.6 249.5 82.1 232.3 Q96 213.5 111.3 207.2 Q86.1 210.7 68.4 185.5 Q88.1 172.8 104 172 Q79.1 166.6 72.9 137.6 Q96.3 132.4 111.3 136.8 Q89.5 123 95 93.7 Q119.5 97.3 132.1 106.9 Q116.7 85.8 133.7 59.9 Q155.4 72.8 163.3 87 Q157.7 61.4 184.7 43 Q199.1 63.4 200 80 Z" fill="#9C6B3F"/>
+<path d="M168 84 C164.9 91.1 162.9 97.2 161.7 102.8 M232 84 C235.1 91.1 237.1 97.2 238.3 102.8 M110 150 C119.9 155 127.1 159.9 132.7 166 M290 150 C280.1 155 272.9 159.9 267.3 166 M126 236 C133.6 230.3 139.3 224.6 145 217.3 M274 236 C266.4 230.3 260.7 224.6 255 217.3" fill="none" stroke-width="4.5"/>
+</g>
+<g id="earL" data-pivot="156 126" data-layer="back">
+<ellipse id="earL-0" data-region="12" cx="148" cy="116" rx="19" ry="19" fill="#FFD23F"/>
+</g>
+<g id="earR" data-pivot="244 126" data-layer="back">
+<ellipse id="earR-0" data-region="13" cx="252" cy="116" rx="19" ry="19" fill="#FFD23F"/>
+</g>
+<g id="head">
+<path id="head-0" data-region="14" d="M200 116 C240 116 266 140 268 172 L282 182 L268 190 L278 204 L262 206 C252 228 228 240 200 240 C172 240 148 228 138 206 L122 204 L132 190 L118 182 L132 172 C134 140 160 116 200 116 Z" fill="#FFD23F"/>
+</g>
+<g id="eyeL" data-pivot="174 168" data-r="13">
+<ellipse id="eyeL-0" data-region="15" cx="174" cy="168" rx="13" ry="13" fill="#FFFFFF"/>
+<ellipse cx="175" cy="170" rx="6.5" ry="6.5" fill="#1D1B3A" stroke="none" class="pupil"/>
+</g>
+<g id="eyeR" data-pivot="226 168" data-r="13">
+<ellipse id="eyeR-0" data-region="16" cx="226" cy="168" rx="13" ry="13" fill="#FFFFFF"/>
+<ellipse cx="225" cy="170" rx="6.5" ry="6.5" fill="#1D1B3A" stroke="none" class="pupil"/>
+</g>
+<g id="face">
+<path id="face-0" data-region="19" d="M200 188 C220 186 236 196 236 210 C236 222 222 230 200 230 C178 230 164 222 164 210 C164 196 180 186 200 188 Z" fill="#FFD23F"/>
+<path id="face-1" data-region="20" d="M184 194 C184 186 216 186 216 194 C216 202 206 208 200 208 C194 208 184 202 184 194 Z" fill="#9C6B3F"/>
+</g>
+<g id="mouth">
+<path d="M200 208 V218 M200 218 C194 227 184 227 180 220 M200 218 C206 227 216 227 220 220" fill="none"/>
+</g>
+<g transform="translate(200 118) scale(1)">
+<g fill="none" stroke="#1D1B3A" stroke-width="6.8" stroke-linejoin="round" stroke-linecap="round">
+<path d="M-44 6 L-52 -40 L-24 -18 L0 -52 L24 -18 L52 -40 L44 6 Z" fill="#FFD23F"/>
+<ellipse cx="0" cy="-8" rx="7" ry="7" fill="#E5383B"/>
+<ellipse cx="-26" cy="-6" rx="5" ry="5" fill="#7CC6FE"/>
+<ellipse cx="26" cy="-6" rx="5" ry="5" fill="#7CC6FE"/>
+</g>
+</g></g>
+</svg>

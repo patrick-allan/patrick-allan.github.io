@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="50 0 300 400" data-skin="#B87A45" data-mouth="200 226 0.85" data-hat="200 106 1" data-eyes="200 150 1.36" data-neck="200 268 1.12" data-body="200 314 74 62" data-cheeks="136 264 196" data-eye-shape="head-0" data-mouth-shape="face-0">
+<g fill="none" stroke="#1D1B3A" stroke-width="6.8" stroke-linejoin="round" stroke-linecap="round">
+<g id="body">
+<ellipse id="body-0" data-region="13" cx="200" cy="314" rx="74" ry="62" fill="#B87A45"/>
+<path d="M150 306 L144 318 M160 326 L154 338 M250 306 L256 318 M240 326 L246 338 M192 316 L190 330 M208 316 L210 330 M200 338 V350" fill="none" stroke-width="4.5"/>
+</g>
+<g id="feet">
+<ellipse id="feet-0" data-region="15" cx="162" cy="373" rx="28" ry="13" fill="#D9A06B"/>
+<ellipse id="feet-1" data-region="16" cx="238" cy="373" rx="28" ry="13" fill="#D9A06B"/>
+<path d="M153 375 V383 M162 376 V384 M171 375 V383 M229 375 V383 M238 376 V384 M247 375 V383" fill="none" stroke-width="4.5"/>
+</g>
+<g id="earL" data-pivot="148 122" data-layer="back">
+<ellipse id="earL-0" data-region="18" cx="142" cy="108" rx="15" ry="16" fill="#B87A45"/>
+<ellipse id="earL-1" cx="143" cy="110" rx="6" ry="7" fill="#6B4326"/>
+</g>
+<g id="earR" data-pivot="252 122" data-layer="back">
+<ellipse id="earR-0" data-region="20" cx="258" cy="108" rx="15" ry="16" fill="#B87A45"/>
+<ellipse id="earR-1" cx="257" cy="110" rx="6" ry="7" fill="#6B4326"/>
+</g>
+<g id="head">
+<path id="head-0" data-region="22" d="M200 92 C236 92 258 100 264 124 C268 142 276 156 280 178 C286 208 286 236 274 250 C262 262 232 264 200 264 C168 264 138 262 126 250 C114 236 114 208 120 178 C124 156 132 142 136 124 C142 100 164 92 200 92 Z" fill="#B87A45"/>
+<path d="M182 98 L178 112 M194 96 L192 114 M206 96 L208 114 M218 98 L222 112" fill="none" stroke-width="4.5"/>
+</g>
+<g id="eyeL" data-pivot="156 150" data-r="14">
+<ellipse id="eyeL-0" data-region="24" cx="156" cy="150" rx="14" ry="14" fill="#FFFFFF"/>
+<ellipse cx="157" cy="153" rx="7" ry="7" fill="#1D1B3A" stroke="none" class="pupil"/>
+<path id="eyeL-1" data-region="22" d="M142 145 C145 131 167 131 170 145 Z" fill="#B87A45"/>
+</g>
+<g id="eyeR" data-pivot="244 150" data-r="14">
+<ellipse id="eyeR-0" data-region="27" cx="244" cy="150" rx="14" ry="14" fill="#FFFFFF"/>
+<ellipse cx="243" cy="153" rx="7" ry="7" fill="#1D1B3A" stroke="none" class="pupil"/>
+<path id="eyeR-1" data-region="22" d="M230 145 C233 131 255 131 258 145 Z" fill="#B87A45"/>
+</g>
+<g id="face">
+<path id="face-0" data-region="30" d="M200 172 C228 172 252 174 260 186 C268 200 268 230 260 242 C250 252 228 252 200 252 C172 252 150 252 140 242 C132 230 132 200 140 186 C148 174 172 172 200 172 Z" fill="#D9A06B"/>
+<path id="face-1" data-region="31" d="M200 178 C222 178 244 180 244 194 C244 208 218 214 200 214 C182 214 156 208 156 194 C156 180 178 178 200 178 Z" fill="#6B4326"/>
+<path d="M176 192 L182 199 M224 192 L218 199" fill="none" stroke-width="8"/>
+<path d="M152 220 V221 M162 230 V231 M248 220 V221 M238 230 V231" fill="none" stroke-width="6"/>
+</g>
+<g id="mouth">
+<path id="mouth-0" d="M187 228 H213 V243 H187 Z" fill="#FFFFFF" stroke-width="4.5"/>
+<path d="M200 228 V243" fill="none" stroke-width="4.5"/>
+<path d="M200 214 V226 M200 225 C192 233 178 233 172 226 M200 225 C208 233 222 233 228 226" fill="none"/>
+</g>
+<g transform="translate(200 106) scale(1)">
+<g fill="none" stroke="#1D1B3A" stroke-width="6.8" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="0" cy="0" rx="74" ry="15" fill="#FFD23F"/>
+<path d="M-38 0 C-38 -46 38 -46 38 0 Z" fill="#FFD23F"/>
+<path d="M-38 -10 C-20 -2 20 -2 38 -10 L38 0 C20 8 -20 8 -38 0 Z" fill="#E5383B"/>
+</g>
+</g></g>
+</svg>
